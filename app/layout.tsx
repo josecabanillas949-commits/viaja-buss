@@ -15,9 +15,6 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "ViajaBuss",
   description: "ViajaBuss web",
-  verification: {
-    google: "NwnStOaR543x5nNbvI2dQ9yVoCFQgQNKYcUWftyAXPY",
-  },
 };
 
 export default function RootLayout({
@@ -30,6 +27,13 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
+      <head>
+        <meta
+          name="google-site-verification"
+          content="NwnStOaR543x5nNbvI2dQ9yVoCFQgQNKYcUWftyAXPY"
+        />
+      </head>
+
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );
